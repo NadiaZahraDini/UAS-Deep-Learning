@@ -1,7 +1,7 @@
 # UAS-Deep-Learning
 Analisis Pengaruh Variasi Arsitektur CNN-BiLSTM terhadap Kinerja Klasifikasi Sentimen Teks Bahasa Indonesia
 
-# Analisis Sentimen Teks Bahasa Indonesia (UAS Deep Learning)
+# 
 
 Nama: Nadia Zahra Dini  
 NIM: 231730049
