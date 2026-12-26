@@ -1,8 +1,4 @@
-# UAS-Deep-Learning
-Analisis Pengaruh Variasi Arsitektur CNN-BiLSTM terhadap Kinerja Klasifikasi Sentimen Teks Bahasa Indonesia
-
-# 
-
+# Analisis Pengaruh Variasi Arsitektur CNN-BiLSTM terhadap Kinerja Klasifikasi Sentimen Teks Bahasa Indonesia
 Nama: Nadia Zahra Dini  
 NIM: 231730049
 
