@@ -1,2 +1,2 @@
 # UAS-Deep-Learning
-Analisis sentimen teks Bahasa Indonesia menggunakan variasi arsitektur CNN dan BiLSTM
+Analisis Pengaruh Variasi Arsitektur CNN-BiLSTM terhadap Kinerja Klasifikasi Sentimen Teks Bahasa Indonesia
