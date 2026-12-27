@@ -33,3 +33,22 @@ Tiga kelas: positive, neutral, negative. Data sudah dibagi menjadi data latih, v
 
 ## 7. Catatan Lanjutan
 Akan dilengkapi: hal yang berhasil, hal yang gagal, keterbatasan, dan tiga ide skripsi.
+
+### Yang berhasil
+- Semua model deep learning mengungguli baseline (macro-F1 0,6679).
+- Macro-F1 tertinggi: Conv1D + BiGRU (0,7636), lalu model usulan Conv1D + BiLSTM (0,7538).
+
+### Yang belum berhasil
+- Model usulan tidak menjadi yang terbaik.
+- Semua model deep learning mengalami overfitting setelah epoch ke-2.
+- Banyak teks positif diprediksi negatif, sebagian mengandung kata negasi.
+
+### Keterbatasan
+- Hanya satu seed (42) dan 500 data uji, sehingga selisih antar model belum meyakinkan.
+- Embedding dilatih dari nol, tanpa model pralatih.
+- Hyperparameter tidak dicari secara sistematis.
+
+### Tiga ide skripsi
+1. Membandingkan model ini dengan IndoBERT dari sisi kinerja dan waktu latih.
+2. Menangani kalimat bernegasi dalam analisis sentimen bahasa Indonesia.
+3. Membuat model sentimen yang dapat menunjukkan kata penyebab prediksinya.
