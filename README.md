@@ -6,8 +6,17 @@ NIM: 231730049
 Penelitian ini menganalisis pengaruh variasi arsitektur CNN-BiLSTM terhadap kinerja klasifikasi sentimen teks bahasa Indonesia.
 
 ## 2. Dataset
-SmSA dari IndoNLU: https://github.com/IndoNLP/indonlu (lisensi CC BY-SA 4.0).  
-Tiga kelas: positive, neutral, negative. Data sudah dibagi menjadi data latih, validasi, dan uji, serta diunduh otomatis oleh notebook.
+Penelitian ini menggunakan dataset SmSA (Sentiment Analysis) dari IndoNLU yang diperoleh melalui repositori GitHub IndoNLP.
+Sumber dataset: https://github.com/IndoNLP/indonlu
+Dataset yang digunakan berada di folder dataset/smsa_doc-sentiment-prosa/, yang terdiri dari tiga file:
+- train_preprocess.tsv: data latih (training).
+- valid_preprocess.tsv: data validasi (validation).
+- test_preprocess.tsv: data uji (testing).
+Dataset ini memiliki tiga kelas sentimen, yaitu:
+- Positive
+- Neutral
+- Negative
+Ketiga bagian data digunakan sesuai fungsinya dalam proses pelatihan, validasi, dan pengujian model. Dataset diunduh secara otomatis melalui notebook.
 
 ## 3. Model
 - Baseline: TF-IDF + Regresi Logistik
@@ -17,9 +26,9 @@ Tiga kelas: positive, neutral, negative. Data sudah dibagi menjadi data latih, v
 - Variasi 3: Embedding + Conv1D + Dense
 
 ## 4. Cara Menjalankan
-1. Buka `UAS_DL_Sentimen_SmSA.ipynb` di Google Colab.
-2. Pilih Runtime > Change runtime type > T4 GPU.
-3. Pilih Runtime > Run all.
+1. Buka https://colab.research.google.com, pilih File > Upload notebook, lalu unggah `UAS_DL_Sentimen_SmSA.ipynb`.
+2. Pilih Runtime > Run all.
+3. Hasil tersimpan di folder `hasil` dan diunduh sebagai `hasil.zip`.
 
 ## 5. Pengaturan Eksperimen
 - Random seed: 42
@@ -28,11 +37,10 @@ Tiga kelas: positive, neutral, negative. Data sudah dibagi menjadi data latih, v
 ## 6. Hasil
 - `tabel_hasil.csv`: perbandingan kinerja model
 - `prediksi_salah.csv`: contoh prediksi yang salah dari model usulan
-- `loss_*.png`: kurva loss
-- `cm_*.png`: confusion matrix
+- `loss_.png`: kurva loss
+- `cm_.png`: confusion matrix
 
 ## 7. Catatan Lanjutan
-Akan dilengkapi: hal yang berhasil, hal yang gagal, keterbatasan, dan tiga ide skripsi.
 
 ### Yang berhasil
 - Semua model deep learning mengungguli baseline (macro-F1 0,6679).
@@ -48,7 +56,3 @@ Akan dilengkapi: hal yang berhasil, hal yang gagal, keterbatasan, dan tiga ide s
 - Embedding dilatih dari nol, tanpa model pralatih.
 - Hyperparameter tidak dicari secara sistematis.
 
-### Tiga ide skripsi
-1. Membandingkan model ini dengan IndoBERT dari sisi kinerja dan waktu latih.
-2. Menangani kalimat bernegasi dalam analisis sentimen bahasa Indonesia.
-3. Membuat model sentimen yang dapat menunjukkan kata penyebab prediksinya.
