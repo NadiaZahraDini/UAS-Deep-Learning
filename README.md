@@ -14,7 +14,6 @@ Dataset yang digunakan berada di folder dataset/smsa_doc-sentiment-prosa/, yang 
 - valid_preprocess.tsv: data validasi (validation).
 - test_preprocess.tsv: data uji (testing).
 
-
 Dataset ini memiliki tiga kelas sentimen, yaitu:
 - Positive
 - Neutral
