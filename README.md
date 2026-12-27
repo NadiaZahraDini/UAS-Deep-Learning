@@ -8,14 +8,18 @@ Penelitian ini menganalisis pengaruh variasi arsitektur CNN-BiLSTM terhadap kine
 ## 2. Dataset
 Penelitian ini menggunakan dataset SmSA (Sentiment Analysis) dari IndoNLU yang diperoleh melalui repositori GitHub IndoNLP.
 Sumber dataset: https://github.com/IndoNLP/indonlu
+
 Dataset yang digunakan berada di folder dataset/smsa_doc-sentiment-prosa/, yang terdiri dari tiga file:
 - train_preprocess.tsv: data latih (training).
 - valid_preprocess.tsv: data validasi (validation).
 - test_preprocess.tsv: data uji (testing).
+
+
 Dataset ini memiliki tiga kelas sentimen, yaitu:
 - Positive
 - Neutral
 - Negative
+
 Ketiga bagian data digunakan sesuai fungsinya dalam proses pelatihan, validasi, dan pengujian model. Dataset diunduh secara otomatis melalui notebook.
 
 ## 3. Model
@@ -26,9 +30,10 @@ Ketiga bagian data digunakan sesuai fungsinya dalam proses pelatihan, validasi, 
 - Variasi 3: Embedding + Conv1D + Dense
 
 ## 4. Cara Menjalankan
-1. Buka https://colab.research.google.com, pilih File > Upload notebook, lalu unggah `UAS_DL_Sentimen_SmSA.ipynb`.
-2. Pilih Runtime > Run all.
-3. Hasil tersimpan di folder `hasil` dan diunduh sebagai `hasil.zip`.
+1. Buka https://colab.research.google.com,
+2. pilih File > Upload notebook, lalu unggah `UAS_DL_Sentimen_SmSA.ipynb`.
+3. Pilih Runtime > Run all.
+4. Hasil tersimpan di folder `hasil` dan diunduh sebagai `hasil.zip`.
 
 ## 5. Pengaturan Eksperimen
 - Random seed: 42
